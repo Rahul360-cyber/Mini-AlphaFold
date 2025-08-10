@@ -1,0 +1,2 @@
+# Mini-AlphaFold
+Hackathon (hacknation)
